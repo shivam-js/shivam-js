@@ -97,7 +97,7 @@ AI-powered recruitment intelligence platform designed to streamline candidate sc
 
 **Tech Stack:** React, Node.js, Express, MongoDB, LangChain, JWT
 
-🔗 Live: https://hireproof-ai.netlify.app/
+🔗 Live: https://hireproof-ai.vercel.app/
 
 🔗 Repository: https://github.com/shivam-js/HireProof-AI
 
