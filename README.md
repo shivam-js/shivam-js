@@ -1,203 +1,112 @@
-# Hi, I'm Shivam Prasad 👋
+<div align="center">
 
-### Software Engineer | Full Stack Developer | AI Systems Builder
+# Hi, I'm Shivam Prasad
 
-Final-year Computer Science student passionate about building production-grade software and AI-powered applications.
+### Software Development Engineer (SDE) • Full-Stack & AI Systems Engineer
 
-I specialize in designing and developing scalable full-stack systems using the MERN stack while integrating modern AI technologies such as LLMs, RAG pipelines, LangChain, LangGraph, and intelligent automation workflows.
+Building scalable web architectures and production-grade AI systems — bridging **distributed full-stack engineering** with **LLMs, Hybrid RAG, Vector Search, and Multi-Agent Workflows**.
 
-Over the past few years, I've focused on solving real-world problems through software — from AI-powered recruitment platforms and misinformation detection systems to multi-agent healthcare automation solutions.
+[![Portfolio](https://img.shields.io/badge/Portfolio-me--shivam--thisside.vercel.app-6366F1?style=for-the-badge&logo=vercel&logoColor=white)](https://me-shivam-thisside.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Shivam%20Prasad-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shivamprasad2026)
+[![GitHub](https://img.shields.io/badge/GitHub-shivam--js-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shivam-js)
 
----
-
-## 🚀 What I Build
-
-* Full Stack Web Applications
-* AI-Powered Software Products
-* Retrieval-Augmented Generation (RAG) Systems
-* Multi-Agent AI Workflows
-* REST API Architectures
-* Authentication & Authorization Systems
-* Cloud-Deployed Production Applications
+</div>
 
 ---
 
-## 🛠️ Tech Stack
+## About Me
 
-### Languages
+I am a **Computer Science Engineer** focused on designing end-to-end software products that solve real-world operational problems. My work sits at the intersection of **Software Engineering (SDE)** and **Applied AI Engineering**:
 
-* Python
-* JavaScript (ES6+)
-* C
+* **Systems & Full-Stack Engineering:** Architecting RESTful & streaming APIs, multi-tenant data models, JWT/RBAC security, rate-limited backends, and code-split React applications.
+* **Applied AI & ML Systems:** Designing **Hybrid Vector + LLM** pipelines, **Retrieval-Augmented Generation (RAG)**, structured JSON evaluation with citations, **LangGraph multi-agent workflows**, and PII-redacted / hallucination-resistant AI systems.
 
-### Frontend
-
-* React.js
-* HTML5
-* CSS3
-* Tailwind CSS
-* GSAP
-* Framer Motion
-
-### Backend
-
-* Node.js
-* Express.js
-* REST APIs
-* JWT Authentication
-* Microservices
-
-### Databases
-
-* MongoDB
-* MySQL
-* SQL
-
-### AI & Intelligent Systems
-
-* LLM Applications
-* LangChain
-* LangGraph
-* Retrieval-Augmented Generation (RAG)
-* Agentic AI
-* NLP
-* Prompt Engineering
-* Groq API Integration
-
-### Tools & Platforms
-
-* Git & GitHub
-* Docker
-* Postman
-* Railway
-* Render
-* Netlify
-* Vercel
-* MongoDB Atlas
-* VS Code
-* Figma
+> **Currently open to:** Software Development Engineer (SDE-1), Full-Stack Engineer, Backend Engineer, and AI / GenAI / LLM Systems Engineer roles.
 
 ---
 
-# 🚀 Featured Projects
+## Core Engineering & AI Capabilities
 
-## HireProof-AI
-
-AI-powered recruitment intelligence platform designed to streamline candidate screening and hiring workflows.
-
-### Key Features
-
-* Resume Intelligence Engine
-* LLM-Powered Candidate Analysis
-* Recruiter Dashboard
-* JWT Authentication
-* Candidate Management System
-* Protected Routes & Persistent Sessions
-* MERN Stack Architecture
-
-**Tech Stack:** React, Node.js, Express, MongoDB, LangChain, JWT
-
-🔗 Live: https://hireproof-ai.vercel.app/
-
-🔗 Repository: https://github.com/shivam-js/HireProof-AI
+| Software Engineering (SDE) | AI / ML & Agentic Systems |
+| :--- | :--- |
+| Scalable MERN & Express 5 REST / Streaming APIs | Hybrid Vector Embeddings + Cosine Similarity Search |
+| Multi-Tenant Auth (JWT, RBAC) & Rate Limiting | Structured LLM Evaluation & Citation Grounding |
+| React 19, Vite Code-Splitting & State Architecture | Retrieval-Augmented Generation (RAG) Pipelines |
+| Database Modeling, Indexing & Aggregation Pipelines | LangChain & LangGraph Multi-Agent Orchestration |
+| Dockerized Workflows & Serverless/Cloud Deployments | Prompt Engineering, Guardrails & Deterministic Fallbacks |
 
 ---
 
-## TruthLens-AI
+## Tech Stack
 
-Real-time misinformation detection and fact-verification platform powered by Retrieval-Augmented Generation (RAG).
-
-### Key Features
-
-* AI Fact Verification
-* Source-Based Evidence Retrieval
-* News Aggregation Pipeline
-* Credibility Scoring
-* Explainable AI Reports
-* Hallucination-Resistant Verification Workflow
-
-**Tech Stack:** React, Node.js, MongoDB, Groq, RAG, News APIs
-
-🔗 Live: https://truthlenss-ai.netlify.app/
-
-🔗 Repository: https://github.com/shivam-js/TruthLens-AI
+* **Languages:** Python, JavaScript (ES6+), C, SQL
+* **Frontend:** React 19, Vite, Tailwind CSS v4, Framer Motion, GSAP, HTML5, CSS3
+* **Backend & APIs:** Node.js, Express.js, REST APIs, NDJSON Streaming, JWT, Multer, Microservices
+* **Databases:** MongoDB (Mongoose, Aggregation), MySQL, Vector Embeddings
+* **AI & LLM Ecosystem:** LangChain, LangGraph, OpenAI API, Groq API, RAG, Agentic Workflows, NLP, Structured Outputs, Prompt Engineering
+* **DevOps & Tools:** Git, GitHub, Docker, Postman, Vercel, Render, Railway, Netlify, MongoDB Atlas, Figma
 
 ---
 
-## Discharge Summary Agent
+## Featured Production Projects
 
-Multi-Agent Healthcare AI system that transforms raw patient discharge records into structured clinical summaries.
+### 1. [HireProof-AI](https://github.com/shivam-js/HireProof-AI) — *Multi-Industry AI Talent Intelligence & Verification Platform*
+[![Live](https://img.shields.io/badge/Live%20Demo-hireproof--ai.vercel.app-10B981?style=flat-square)](https://hireproof-ai.vercel.app/)
+[![Repo](https://img.shields.io/badge/Source-GitHub-6366F1?style=flat-square)](https://github.com/shivam-js/HireProof-AI)
 
-### Key Features
-
-* LangGraph Multi-Agent Workflow
-* Information Extraction
-* Medication Reconciliation
-* Conflict Detection
-* Safety Validation
-* Feedback-Driven Correction Loops
-* Clinical RAG Pipeline
-
-**Tech Stack:** Python, LangChain, LangGraph, RAG, Groq
-
-🔗 Repository: https://github.com/shivam-js/Discharge-Summary-Agent
+An industry-agnostic hiring intelligence platform built for HR teams across **Tech, Finance, Healthcare, Sales, Operations, Design, and Legal**—replacing brittle keyword ATS filters with explainable, evidence-backed evaluation.
+* **JD PDF/DOCX Auto-Extraction & Rubric Engine:** Parses uploaded Job Descriptions (`pdf-parse`, `mammoth`) and generates weighted competency rubrics automatically.
+* **Hybrid Vector + LLM Scoring:** Combines dense semantic embeddings (`text-embedding-3-small` + local 256-dim fallback) with structured LLM scoring that cites **verbatim `evidenceQuote` snippets** from resumes.
+* **Blind Hiring & Fairness:** One-click PII redaction (`redactedProfile`) masks names, emails, phones, URLs, and institutions during initial screening.
+* **Production Full-Stack UX:** Real-time NDJSON streaming upload stepper, natural-language semantic candidate search, 5-axis SVG Radar comparison, interview scheduling with Resend email invites, CSV reporting, rate limiting, and `React.lazy` code-splitting.
+* **Stack:** `React 19`, `Tailwind CSS v4`, `Framer Motion`, `Node.js`, `Express 5`, `MongoDB`, `LangChain`, `Groq`, `OpenAI Embeddings`, `Resend`
 
 ---
 
-## Smart Expense Tracker
+### 2. [Discharge Summary Agent](https://github.com/shivam-js/Discharge-Summary-Agent) — *Multi-Agent Healthcare AI System*
+[![Repo](https://img.shields.io/badge/Source-GitHub-6366F1?style=flat-square)](https://github.com/shivam-js/Discharge-Summary-Agent)
 
-Production-ready personal finance management platform built using the MERN stack.
-
-### Key Features
-
-* JWT Authentication
-* Expense Tracking
-* Budget Management
-* REST API Architecture
-* Analytics Dashboard
-* Responsive UI
-* Cloud Deployment
-
-**Tech Stack:** React, Node.js, Express, MongoDB
-
-🔗 Live: https://smart-expense-trackee.netlify.app/
-
-🔗 Repository: https://github.com/shivam-js/Smart-Expense-Tracker
+Multi-agent clinical AI pipeline that transforms unstructured patient discharge records into validated, structured clinical summaries.
+* Orchestrates specialized agents in **LangGraph** for entity extraction, medication reconciliation, conflict detection, and safety validation.
+* Implements feedback-driven self-correction loops and a clinical **RAG pipeline** to minimize hallucinations in medical documentation.
+* **Stack:** `Python`, `LangChain`, `LangGraph`, `RAG`, `Groq`
 
 ---
 
-# 📈 Engineering Interests
+### 3. [TruthLens-AI](https://github.com/shivam-js/TruthLens-AI) — *Real-Time RAG Misinformation & Fact-Verification Platform*
+[![Live](https://img.shields.io/badge/Live%20Demo-truthlenss--ai.netlify.app-10B981?style=flat-square)](https://truthlenss-ai.netlify.app/)
+[![Repo](https://img.shields.io/badge/Source-GitHub-6366F1?style=flat-square)](https://github.com/shivam-js/TruthLens-AI)
 
-* Software Engineering
-* Full Stack Development
-* AI Engineering
-* Agentic AI Systems
-* RAG Architectures
-* Backend Engineering
-* System Design
-* Developer Productivity Tools
+Fact-verification platform that cross-references claims against live news sources using Retrieval-Augmented Generation.
+* Built a news aggregation and source-retrieval pipeline that computes credibility scores and generates **explainable, citation-backed verification reports**.
+* **Stack:** `React`, `Node.js`, `MongoDB`, `Groq`, `RAG`, `News APIs`
 
 ---
 
-# 🎯 Current Focus
+### 4. [Smart Expense Tracker](https://github.com/shivam-js/Smart-Expense-Tracker) — *Full-Stack Personal Finance Platform*
+[![Live](https://img.shields.io/badge/Live%20Demo-smart--expense--trackee.netlify.app-10B981?style=flat-square)](https://smart-expense-trackee.netlify.app/)
+[![Repo](https://img.shields.io/badge/Source-GitHub-6366F1?style=flat-square)](https://github.com/shivam-js/Smart-Expense-Tracker)
 
-* Building AI-powered SaaS products
-* Deepening expertise in Agentic AI
-* Backend Engineering & Distributed Systems
-* Production-Ready Full Stack Architectures
-* Open to Full Stack and AI Engineering opportunities
-
----
-
-# 📫 Connect With Me
-
-* GitHub: https://github.com/shivam-js
-* Portfolio: https://me-shivam-thisside.vercel.app/
-* LinkedIn: https://www.linkedin.com/in/shivamprasad2026
+Production MERN application for real-time expense tracking, budget management, and financial analytics.
+* Secured with **JWT authentication**, protected REST APIs, interactive spending analytics, and responsive cloud deployment.
+* **Stack:** `React`, `Node.js`, `Express.js`, `MongoDB`, `JWT`
 
 ---
 
-> "Building software that solves real problems — combining engineering fundamentals with practical AI."
+## Engineering Focus & Interests
 
+* **System Design & Backend Engineering:** High-throughput APIs, streaming responses, caching, and multi-tenant security.
+* **Production AI Engineering:** Hybrid Search (Vector + Lexical), Agentic Workflows, Evaluation & Observability, and Hallucination Mitigation.
+* **Product-Minded Full-Stack Development:** Accessible, high-craft UIs with measurable performance optimization.
 
-⭐ Always building, learning, and improving through real-world development.
+---
+
+<div align="center">
+
+### Let's Connect
+
+[Portfolio](https://me-shivam-thisside.vercel.app/) • [LinkedIn](https://www.linkedin.com/in/shivamprasad2026) • [GitHub](https://github.com/shivam-js)
+
+*"Combining strong software engineering fundamentals with practical, verifiable AI."*
+
+</div>
