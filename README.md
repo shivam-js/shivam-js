@@ -6,7 +6,7 @@
 
 Building scalable web architectures and production-grade AI systems — bridging **distributed backend & full-stack engineering** with **Hybrid RAG, Fine-Tuned Local LLMs, On-Device Computer Vision, and Multi-Agent Systems**.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-shivam--js.me-6366F1?style=for-the-badge&logo=vercel&logoColor=white)](https://shivam-js.me/))
+[![Portfolio](https://img.shields.io/badge/Portfolio-shivam--js.me-6366F1?style=for-the-badge&logo=vercel&logoColor=white)](https://shivam-js.me/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Shivam%20Prasad-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shivamprasad2026)
 [![GitHub](https://img.shields.io/badge/GitHub-shivam--js-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shivam-js)
 
